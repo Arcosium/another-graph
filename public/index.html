@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Another Graph | A two-player data puzzle</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script defer src="observations.js"></script>
+<script defer src="game.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand"><svg viewBox="0 0 44 40" width="44" height="40" fill="none" stroke-width="5" stroke-linejoin="round" aria-hidden="true">
+    <path stroke="#006352" d="M2 29 15 6 28 29 42 12"/><path stroke="#ab344e" d="M2 17 15 34 28 11 42 28"/>
+  </svg>Another Graph</div>
+  <nav aria-label="Game"><button id="help">How to play</button><button id="start">Pair mode</button></nav>
+</header>
+<main></main>
+<footer>
+  <div>Monthly CO₂ · 2000–2025 · <a href="https://gml.noaa.gov/ccgg/trends/data.html">NOAA Global Monitoring Laboratory</a></div>
+  <button id="source">About the data</button>
+</footer>
+<dialog id="info" aria-labelledby="topic">
+  <h2 id="topic"></h2><div id="body"></div><form method="dialog"><button class="primary">Got it</button></form>
+</dialog>
+<noscript>Enable JavaScript to compare the 26 records.</noscript>
+</body>
+</html>
